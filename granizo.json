@@ -1,38 +1,59 @@
 {
- "updated": "2026-12-01T00:15:41.460Z",
- "date": "2026-11-30",
- "noticias": 5,
+ "updated": "2026-12-01T16:27:48.765Z",
+ "date": "2026-12-01",
+ "noticias": 2,
  "barrios": [
   {
-   "name": "Talleres",
-   "first": "2026-11-30T23:43:33.000Z",
+   "name": "Observatorio",
+   "first": "2026-12-01T11:30:44.000Z",
    "sources": [
     {
-     "src": "eldoce",
-     "time": "2026-11-30T23:43:33.000Z",
-     "title": "El lugar de Córdoba que quedó cubierto de granizo en medio del alerta por tormentas fuertes - eldoce",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczNrOS1rLTRlY2NVa2hpcTZUbzFHMWdUcWJVRDZFVTRlVTl5NEEtZXpLRW9HcjZWZ0RBLXJ2bVhCWWFxYWExSUNGUXFlejRxLWZuOFphQnducTkxOHVFdGw3cm9LN1E2WTBaVmtidWhMR1ZCRXd1REQ5VGhrVW82MHNJUnZ3d1JFQWRWM2J2QXZITnRta0Y1MG1WU3hGdmFvNG9NVVVQWkxnMmMwaXE2V2RzVDB5M0NndnlOamEtcFNab29sNGdSR2Z6R2g?oc=5"
+     "src": "Vía País",
+     "time": "2026-12-01T11:30:44.000Z",
+     "title": "Rige alerta naranja por tormentas y granizo en Córdoba: cuáles son las zonas afectadas - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMGhNM05OdFVNZHY3SzRQZGtCV1kxeVdXTE5IdGxRa1VWY1RwdDhZYnl4bmZaWGNUYVIybUtuS19fbi1SNi1FUEZINDNYZkl3eHZNbjBobl9wa2VKOGdhd19KYnRJM0JHT1Rlb1dTTWVOcFotbEp5RTBRZnRUZVQyYjJTQkEyMDdHZDZBUXVCVVV4VzhoQVhSNEdlZ3pYNFVXcHg1cHpvY3FZN0VpaUp0YXdrdEFyaUVEU2EzSkJXUnJFNTNiTFd5dGZzc0Vsa1p3?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "Alta Gracia",
+   "first": "2026-12-01T11:30:44.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2026-12-01T11:30:44.000Z",
+     "title": "Rige alerta naranja por tormentas y granizo en Córdoba: cuáles son las zonas afectadas - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMGhNM05OdFVNZHY3SzRQZGtCV1kxeVdXTE5IdGxRa1VWY1RwdDhZYnl4bmZaWGNUYVIybUtuS19fbi1SNi1FUEZINDNYZkl3eHZNbjBobl9wa2VKOGdhd19KYnRJM0JHT1Rlb1dTTWVOcFotbEp5RTBRZnRUZVQyYjJTQkEyMDdHZDZBUXVCVVV4VzhoQVhSNEdlZ3pYNFVXcHg1cHpvY3FZN0VpaUp0YXdrdEFyaUVEU2EzSkJXUnJFNTNiTFd5dGZzc0Vsa1p3?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "Carlos Paz",
+   "first": "2026-12-01T11:30:44.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2026-12-01T11:30:44.000Z",
+     "title": "Rige alerta naranja por tormentas y granizo en Córdoba: cuáles son las zonas afectadas - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMGhNM05OdFVNZHY3SzRQZGtCV1kxeVdXTE5IdGxRa1VWY1RwdDhZYnl4bmZaWGNUYVIybUtuS19fbi1SNi1FUEZINDNYZkl3eHZNbjBobl9wa2VKOGdhd19KYnRJM0JHT1Rlb1dTTWVOcFotbEp5RTBRZnRUZVQyYjJTQkEyMDdHZDZBUXVCVVV4VzhoQVhSNEdlZ3pYNFVXcHg1cHpvY3FZN0VpaUp0YXdrdEFyaUVEU2EzSkJXUnJFNTNiTFd5dGZzc0Vsa1p3?oc=5"
     }
    ]
   }
  ],
  "reportes": [
   {
-   "src": "eldoce",
-   "time": "2026-11-30T23:43:33.000Z",
-   "title": "El lugar de Córdoba que quedó cubierto de granizo en medio del alerta por tormentas fuertes",
-   "link": "https://eldoce.tv/actualidad/2026/11/30/el-lugar-de-cordoba-que-quedo-cubierto-de-granizo-en-medio-del-alerta-por-tormentas-fuertes/"
+   "src": "Vía País",
+   "time": "2026-12-01T11:30:44.000Z",
+   "title": "Rige alerta naranja por tormentas y granizo en Córdoba: cuáles son las zonas afectadas",
+   "link": "https://viapais.com.ar/cordoba/alerta-naranja-tormentas-granizo-cordoba-martes-1-diciembre-zonas-afectadas-pronostico_0_IOjcy1qaqR.html"
   }
  ],
  "debug": [
-  "Google Noticias 200 40",
-  "* eldoce: El lugar de Córdoba que quedó cubierto de granizo en medio del alerta por tormentas fuerte -> https://eldoce.tv/actualidad/2026/11/30/el-lugar-de-cordoba-que-quedo-cubierto-de-granizo-en-medio-del-alerta-por-tormentas-fuertes/ (9 párrafos)",
-  "- Vía País: Atención, Córdoba: se vienen tormentas fuertes, posible granizo y ráfagas fuertes - Vía Pa (pronóstico, se ignora)",
-  "Google Noticias 200 2",
-  "* eldoce: El lugar de Córdoba que quedó cubierto de granizo en medio del alerta por tormentas fuerte -> https://eldoce.tv/actualidad/2026/11/30/el-lugar-de-cordoba-que-quedo-cubierto-de-granizo-en-medio-del-alerta-por-tormentas-fuertes/ (9 párrafos)",
+  "Google Noticias 200 29",
+  "* Vía País: Rige alerta naranja por tormentas y granizo en Córdoba: cuáles son las zonas afectadas - V -> https://viapais.com.ar/cordoba/alerta-naranja-tormentas-granizo-cordoba-martes-1-diciembre-zonas-afectadas-pronostico_0_IOjcy1qaqR.html (15 párrafos)",
+  "Google Noticias 200 1",
   "Google Noticias 200 100",
-  "* eldoce: El lugar de Córdoba que quedó cubierto de granizo en medio del alerta por tormentas fuerte -> https://eldoce.tv/actualidad/2026/11/30/el-lugar-de-cordoba-que-quedo-cubierto-de-granizo-en-medio-del-alerta-por-tormentas-fuertes/ (9 párrafos)",
-  "Google Noticias 200 3",
-  "- Vía País: Atención, Córdoba: se vienen tormentas fuertes, posible granizo y ráfagas fuertes - Vía Pa (pronóstico, se ignora)"
+  "Google Noticias 200 25",
+  "* Vía País: Rige alerta naranja por tormentas y granizo en Córdoba: cuáles son las zonas afectadas - V -> https://viapais.com.ar/cordoba/alerta-naranja-tormentas-granizo-cordoba-martes-1-diciembre-zonas-afectadas-pronostico_0_IOjcy1qaqR.html (15 párrafos)"
  ]
 }
