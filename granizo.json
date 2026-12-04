@@ -1,13 +1,34 @@
 {
- "updated": "2026-12-03T16:45:58.754Z",
- "date": "2026-12-03",
- "noticias": 0,
- "barrios": [],
- "reportes": [],
+ "updated": "2026-12-04T09:07:10.919Z",
+ "date": "2026-12-04",
+ "noticias": 1,
+ "barrios": [
+  {
+   "name": "Maipú",
+   "first": "2026-12-04T03:01:43.000Z",
+   "sources": [
+    {
+     "src": "La Voz del Interior",
+     "time": "2026-12-04T03:01:43.000Z",
+     "title": "Maipú Garage. Especialistas en reparación de granizo y microbollos en Córdoba - La Voz del Interior",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGhETnZMcGRVNUpsWTNMU0lDV1NQTVpUbldIZl9UdllpYTFtcEVLRXAzdWI5ZkQtVXJvb05yWExRNGpTSTNFQV9lS21tRnhLaGptYmRpWmhod3VsQVdOVk4zOU9adC1adXVRZlQyeEZhUFpha0NCSnFVTDAtZ1g3NDNGZU10S25vbm9aS1NoZ08yLTM5TkZpOUdIOGpXbC1LRTJja1FQQi16R3F4cEFxUFF3?oc=5"
+    }
+   ]
+  }
+ ],
+ "reportes": [
+  {
+   "src": "La Voz del Interior",
+   "time": "2026-12-04T03:01:43.000Z",
+   "title": "Maipú Garage. Especialistas en reparación de granizo y microbollos en Córdoba",
+   "link": "https://www.lavoz.com.ar/espacio-de-marca/especialistas-reparacion-granizo-microbollos-cordoba_0_2dA1bi4GNj.html"
+  }
+ ],
  "debug": [
   "Google Noticias 200 4",
   "Google Noticias 200 0",
-  "Google Noticias 200 100",
-  "Google Noticias 200 4"
+  "Google Noticias 200 14",
+  "* La Voz del Interior: Maipú Garage. Especialistas en reparación de granizo y microbollos en Córdoba - La Voz del -> https://www.lavoz.com.ar/espacio-de-marca/especialistas-reparacion-granizo-microbollos-cordoba_0_2dA1bi4GNj.html (12 párrafos)",
+  "Google Noticias 200 5"
  ]
 }
