@@ -1,42 +1,13 @@
 {
- "updated": "2026-12-05T01:13:28.016Z",
- "date": "2026-12-04",
- "noticias": 3,
- "barrios": [
-  {
-   "name": "Maipú",
-   "first": "2026-12-04T03:01:43.000Z",
-   "sources": [
-    {
-     "src": "La Voz del Interior",
-     "time": "2026-12-04T03:01:43.000Z",
-     "title": "Maipú Garage. Especialistas en reparación de granizo y microbollos en Córdoba - La Voz del Interior",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGhETnZMcGRVNUpsWTNMU0lDV1NQTVpUbldIZl9UdllpYTFtcEVLRXAzdWI5ZkQtVXJvb05yWExRNGpTSTNFQV9lS21tRnhLaGptYmRpWmhod3VsQVdOVk4zOU9adC1adXVRZlQyeEZhUFpha0NCSnFVTDAtZ1g3NDNGZU10S25vbm9aS1NoZ08yLTM5TkZpOUdIOGpXbC1LRTJja1FQQi16R3F4cEFxUFF3?oc=5"
-    }
-   ]
-  }
- ],
- "reportes": [
-  {
-   "src": "Perfil",
-   "time": "2026-12-04T13:37:09.000Z",
-   "title": "Córdoba declaró la emergencia agropecuaria por granizo: quiénes son los productores alcanzados y qué beneficios tendrán",
-   "link": "https://www.perfil.com/cordoba/cordoba-declaro-la-emergencia-agropecuaria-por-granizo-quienes-son-los-productores-alcanzados-y-que-beneficios-tendran-afwSd5K30InD"
-  },
-  {
-   "src": "La Voz del Interior",
-   "time": "2026-12-04T03:01:43.000Z",
-   "title": "Maipú Garage. Especialistas en reparación de granizo y microbollos en Córdoba",
-   "link": "https://www.lavoz.com.ar/espacio-de-marca/especialistas-reparacion-granizo-microbollos-cordoba_0_2dA1bi4GNj.html"
-  }
- ],
+ "updated": "2026-12-05T09:35:04.235Z",
+ "date": "2026-12-05",
+ "noticias": 0,
+ "barrios": [],
+ "reportes": [],
  "debug": [
-  "Google Noticias 200 14",
-  "* Perfil: Córdoba declaró la emergencia agropecuaria por granizo: quiénes son los productores alcanz -> https://www.perfil.com/cordoba/cordoba-declaro-la-emergencia-agropecuaria-por-granizo-quienes-son-los-productores-alcanzados-y-que-beneficios-tendran-afwSd5K30InD (11 párrafos)",
+  "Google Noticias 200 17",
   "Google Noticias 200 0",
   "Google Noticias 200 14",
-  "* Perfil: Córdoba declaró la emergencia agropecuaria por granizo: quiénes son los productores alcanz -> https://www.perfil.com/cordoba/cordoba-declaro-la-emergencia-agropecuaria-por-granizo-quienes-son-los-productores-alcanzados-y-que-beneficios-tendran-afwSd5K30InD (11 párrafos)",
-  "* La Voz del Interior: Maipú Garage. Especialistas en reparación de granizo y microbollos en Córdoba - La Voz del -> https://www.lavoz.com.ar/espacio-de-marca/especialistas-reparacion-granizo-microbollos-cordoba_0_2dA1bi4GNj.html (12 párrafos)",
-  "Google Noticias 200 1"
+  "Google Noticias 200 0"
  ]
 }
