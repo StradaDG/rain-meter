@@ -1,13 +1,15 @@
 {
- "updated": "2026-12-07T07:44:40.309Z",
+ "updated": "2026-12-07T21:27:47.651Z",
  "date": "2026-12-07",
- "noticias": 0,
+ "noticias": 2,
  "barrios": [],
  "reportes": [],
  "debug": [
-  "Google Noticias 200 20",
+  "Google Noticias 200 37",
+  "- La Voz del Interior: Alerta naranja por tormentas en Córdoba: prevén lluvias intensas, ráfagas de hasta 90 km/h (pronóstico, se ignora)",
   "Google Noticias 200 4",
-  "Google Noticias 200 57",
-  "Google Noticias 200 0"
+  "Google Noticias 200 80",
+  "- La Voz del Interior: Alerta naranja por tormentas en Córdoba: prevén lluvias intensas, ráfagas de hasta 90 km/h (pronóstico, se ignora)",
+  "Google Noticias 200 1"
  ]
 }
