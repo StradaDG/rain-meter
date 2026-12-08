@@ -1,13 +1,49 @@
 {
- "updated": "2026-12-08T07:14:31.487Z",
+ "updated": "2026-12-08T19:40:31.970Z",
  "date": "2026-12-08",
- "noticias": 0,
- "barrios": [],
- "reportes": [],
+ "noticias": 4,
+ "barrios": [
+  {
+   "name": "Carlos Paz",
+   "first": "2026-12-08T11:15:58.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2026-12-08T11:15:58.000Z",
+     "title": "Clima en Córdoba: dónde rige alerta por tormentas y granizo este martes 8 de diciembre - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzJMejE3Zktib2JpLXU5QkhLYWZYQ1llTWd4VndOT253SXh6dlVxcDN1TmVISkNuc01KWlVPcnpRVm9McUhFRTZsVTVzYWoxSDY4ZXI1SW84YWI0NVlOUnhjZDVCOGJpMEp6NVRBQzVpRkx6MjNaODlGVmV2X0tUOUxrWkVJczBNUzJzV2ctTDNWLUVqaDIwLVlaZWlndDVOVHR4akdLTlZXcmNhUGNTSmtzbld3a1hr?oc=5"
+    }
+   ]
+  }
+ ],
+ "reportes": [
+  {
+   "src": "Hoy Día Córdoba",
+   "time": "2026-12-08T13:52:04.000Z",
+   "title": "Advierten por tormentas, granizo y ráfagas de hasta 90 km/h durante el feriado | 8 de diciembre de 2026",
+   "link": "https://hoydia.com.ar/hoy-cordoba/advierten-por-tormentas-granizo-y-rafagas-de-hasta-90-km-h-durante-el-feriado/"
+  },
+  {
+   "src": "Cadena 3",
+   "time": "2026-12-08T12:51:26.000Z",
+   "title": "Un temporal azota Mendoza, Córdoba y Tucumán: lluvia y granizo causan estragos",
+   "link": "https://www.cadena3.com/noticia/sociedad/un-temporal-azota-mendoza-cordoba-y-tucuman-lluvia-y-granizo-causan-estragos_620284"
+  },
+  {
+   "src": "Vía País",
+   "time": "2026-12-08T11:15:58.000Z",
+   "title": "Clima en Córdoba: dónde rige alerta por tormentas y granizo este martes 8 de diciembre",
+   "link": "https://viapais.com.ar/cordoba/clima-cordoba-martes-8-diciembre-rige-alerta-tormentas-caida-granizo_0_mOempIfVCn.html"
+  }
+ ],
  "debug": [
-  "Google Noticias 200 42",
-  "Google Noticias 200 8",
+  "Google Noticias 200 46",
+  "* Hoy Día Córdoba: Advierten por tormentas, granizo y ráfagas de hasta 90 km/h durante el feriado | 8 de dici -> https://hoydia.com.ar/hoy-cordoba/advierten-por-tormentas-granizo-y-rafagas-de-hasta-90-km-h-durante-el-feriado/ (19 párrafos)",
+  "* Cadena 3 Argentina: Un temporal azota Mendoza, Córdoba y Tucumán: lluvia y granizo causan estragos - Cadena 3  -> https://www.cadena3.com/noticia/sociedad/un-temporal-azota-mendoza-cordoba-y-tucuman-lluvia-y-granizo-causan-estragos_620284 (62 párrafos)",
+  "* Vía País: Clima en Córdoba: dónde rige alerta por tormentas y granizo este martes 8 de diciembre - V -> https://viapais.com.ar/cordoba/clima-cordoba-martes-8-diciembre-rige-alerta-tormentas-caida-granizo_0_mOempIfVCn.html (15 párrafos)",
+  "Google Noticias 200 10",
   "Google Noticias 200 100",
-  "Google Noticias 200 2"
+  "* Cadena 3 Argentina: Un temporal azota Mendoza, Córdoba y Tucumán: lluvia y granizo causan estragos - Cadena 3  -> https://www.cadena3.com/noticia/sociedad/un-temporal-azota-mendoza-cordoba-y-tucuman-lluvia-y-granizo-causan-estragos_620284 (62 párrafos)",
+  "Google Noticias 429 0"
  ]
 }
