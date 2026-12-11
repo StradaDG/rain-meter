@@ -1,13 +1,67 @@
 {
- "updated": "2026-12-10T08:04:38.597Z",
+ "updated": "2026-12-11T01:49:37.048Z",
  "date": "2026-12-10",
- "noticias": 0,
- "barrios": [],
- "reportes": [],
+ "noticias": 4,
+ "barrios": [
+  {
+   "name": "Carlos Paz",
+   "first": "2026-12-10T14:21:10.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2026-12-10T14:21:10.000Z",
+     "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPVUZpV0gxLVg5dXlueUdwc3hFRGVWQnhDcFdPUGQ2XzZZRzY0RG1VRUY3THVGcEtjNl9lTGxaY01VQ1V5ckFHTFREZWgtaTUzbXVtTDBzQUxkWHkzb0dGOGtURURRU2d2azZJZW1PUDdMcWhMdGVpeTUyYXR1WUtFZE5aSlhhRmQwTFhCRFBOMHM5YVBtUVNsczE0TTFNaHowX3pvM0w4d2ZtMXpyaUdJNEp2ZGl0dFk1WF81M0UtdFlqLVBxbGxrR3g0dkJrZzBieFFOc2FRRHB5Q1paZDBlSGJqR09lTnpqN2k4WG8yQ3o2VGtHSnIxczdtcTdNemZQR1A1eGlZUFc1TGVPY05RVHptLWI0V3FDZ3FJWmNn?oc=5"
+    },
+    {
+     "src": "Vía País",
+     "time": "2026-12-10T14:21:10.000Z",
+     "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmpWdm5VVUZIMWUwbmJPRW8xNGhQQWxXcVpyMzVabHljNzVQRmhHQTVtbVZ4SUpJM1YtV2RHSVVqVUNkT3g2OW1IWGFrSFZoTERrVjRQOEFBSmtOMXJyVGJySlVRZC1BWUFOVlRtRDhuVmE0X3p5anY1YmJPT3RiMHFtMkdkQmtIQTIwT29vWDJrUTFidmZlbm4tZmtjQ1ZrNGtvbHRXR3A2SG8?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "Talleres",
+   "first": "2026-12-10T21:58:44.000Z",
+   "sources": [
+    {
+     "src": "eldoce",
+     "time": "2026-12-10T21:58:44.000Z",
+     "title": "Volvió la lluvia y hay alerta por tormentas con granizo en Córdoba: advierten por crecidas de ríos - eldoce",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakczd2hBdGZrZE5sYlBnZnRacmlPenlvaTZDU1hXXzB0eTdTWGhsckl6YWd6NDJlZ09IT241bE1Sb29Za08zdXFLUXRZSVlGWnNDbEF2N2dxTTNOWmkzeWV6OThPWmxieWtkSWtnYk1adXFBUWx2UEZOZkdfbHg3ZGJwT0V5N2RVelBUcmlvQk11UHVIRnJXUldHSU1SWHFnTFczeUV6REpGWGZqWnlKdmQ1UmlyN1VZTlFVZ24wcGd3TW5KdWlFZTdEQWdRV0NENE9fZNIB6AFBVV95cUxNczU4bkk1bU53eGZHclkzOVJleDY2VmFxa1lDM2JBVVRxMzlDY0c3MHQ0a2ZPbHlPMDk5Z1lrVkYtVlY5aGpKc2NKMUQxbFdnRG9JQUNPelZXcXV3b2d2TzY3ODM4eGRPazIwRUM3Z0lCeFFhS0JlLWtta2xMdW01Z1p3NHdrVXB3S1g1VG5NSERyeUg3MWY2THNsd3Y0anFUQVJKellhVDBxR0ZsQ0dQWkhTbWlwZGF4d3d3MVRDcHVFMnR1M05yNXhHYVNEc2JjMml6OXI4ZDlhcEl5TU5wZTVDdTB4MVpK?oc=5"
+    }
+   ]
+  }
+ ],
+ "reportes": [
+  {
+   "src": "eldoce",
+   "time": "2026-12-10T21:58:44.000Z",
+   "title": "Volvió la lluvia y hay alerta por tormentas con granizo en Córdoba: advierten por crecidas de ríos",
+   "link": "https://eldoce.tv/actualidad/2026/12/10/volvio-la-lluvia-y-hay-alerta-por-tormentas-con-granizo-en-cordoba-advierten-por-crecidas-de-rios/"
+  },
+  {
+   "src": "Vía País",
+   "time": "2026-12-10T14:21:10.000Z",
+   "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo",
+   "link": "https://viapais.com.ar/cordoba/clima-cordoba-alerta-tormentas-granizo-jueves-10-diciembre_0_uwwxWTX6LJ.html,/cordoba/clima-cordoba-alerta-tormentas-granizo-jueves-10-diciembre_0_uwwxWTX6LJ.html"
+  },
+  {
+   "src": "Vía País",
+   "time": "2026-12-10T14:21:10.000Z",
+   "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo",
+   "link": "https://viapais.com.ar/cordoba/clima-cordoba-alerta-tormentas-granizo-jueves-10-diciembre_0_uwwxWTX6LJ.html"
+  }
+ ],
  "debug": [
-  "Google Noticias 200 40",
+  "Google Noticias 200 32",
+  "* eldoce: Volvió la lluvia y hay alerta por tormentas con granizo en Córdoba: advierten por crecidas -> https://eldoce.tv/actualidad/2026/12/10/volvio-la-lluvia-y-hay-alerta-por-tormentas-con-granizo-en-cordoba-advierten-por-crecidas-de-rios/ (8 párrafos)",
+  "* Vía País: Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-alerta-tormentas-granizo-jueves-10-diciembre_0_uwwxWTX6LJ.html,/cordoba/clima-cordoba-alerta-tormentas-granizo-jueves-10-diciembre_0_uwwxWTX6LJ.html (11 párrafos)",
   "Google Noticias 200 0",
-  "Google Noticias 200 100",
-  "Google Noticias 200 3"
+  "Google Noticias 200 40",
+  "* eldoce: Volvió la lluvia y hay alerta por tormentas con granizo en Córdoba: advierten por crecidas -> https://eldoce.tv/actualidad/2026/12/10/volvio-la-lluvia-y-hay-alerta-por-tormentas-con-granizo-en-cordoba-advierten-por-crecidas-de-rios/ (8 párrafos)",
+  "Google Noticias 200 11",
+  "* Vía País: Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-alerta-tormentas-granizo-jueves-10-diciembre_0_uwwxWTX6LJ.html (11 párrafos)"
  ]
 }
