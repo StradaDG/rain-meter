@@ -1,22 +1,13 @@
 {
- "updated": "2026-12-11T17:42:52.923Z",
- "date": "2026-12-11",
- "noticias": 2,
+ "updated": "2026-12-12T09:12:27.727Z",
+ "date": "2026-12-12",
+ "noticias": 0,
  "barrios": [],
- "reportes": [
-  {
-   "src": "La Voz del Interior",
-   "time": "2026-12-11T12:07:52.000Z",
-   "title": "El Niño. Córdoba bajo alerta por tormentas: prevén lluvias intensas, granizo y ráfagas de hasta 65 km/h",
-   "link": "https://www.lavoz.com.ar/servicios/cordoba-alerta-tormentas-preven-lluvias-intensas-granizo-rafagas-65-kmh_0_KpjzrcoLZN.html"
-  }
- ],
+ "reportes": [],
  "debug": [
-  "Google Noticias 200 41",
-  "* La Voz del Interior: El Niño. Córdoba bajo alerta por tormentas: prevén lluvias intensas, granizo y ráfagas de  -> https://www.lavoz.com.ar/servicios/cordoba-alerta-tormentas-preven-lluvias-intensas-granizo-rafagas-65-kmh_0_KpjzrcoLZN.html (19 párrafos)",
+  "Google Noticias 200 37",
   "Google Noticias 200 0",
-  "Google Noticias 200 35",
-  "* La Voz del Interior: El Niño. Córdoba bajo alerta por tormentas: prevén lluvias intensas, granizo y ráfagas de  -> https://www.lavoz.com.ar/servicios/cordoba-alerta-tormentas-preven-lluvias-intensas-granizo-rafagas-65-kmh_0_KpjzrcoLZN.html (19 párrafos)",
-  "Google Noticias 200 49"
+  "Google Noticias 200 34",
+  "Google Noticias 200 45"
  ]
 }
