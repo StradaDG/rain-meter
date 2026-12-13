@@ -1,87 +1,30 @@
 {
- "updated": "2026-12-13T01:25:05.494Z",
- "date": "2026-12-12",
- "noticias": 12,
- "barrios": [
-  {
-   "name": "Centro",
-   "first": "2026-12-12T15:09:41.000Z",
-   "sources": [
-    {
-     "src": "La Voz del Interior",
-     "time": "2026-12-12T20:07:52.000Z",
-     "title": "Cayó granizo en el centro de Córdoba y rige la alerta por tormentas: prevén ráfagas de 90 km/h - La Voz del Interior",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUNITlgyT2lHSnlBdlJWSHdvNXpZTUdPNUhiRV9DUzU5S0NWNDl5X1k5Rk1MNTQtV2hLaVg0UFVGbl9XSDZ2Q3k4T0FFckxJQ29SZm5yLVduM0VkRGEwQ1J1akFoZkV2QzBzT1p6TU9wZ3o5TkJVdjZURU9reFc4dlZ4bW5mRDVQX3RzS1h1QTRZbzhra1hTa0tKaV9oblc1NWxkTC16SjZMay1ISzZDQjFkM2J5WjlKTG5uUDMwMA?oc=5"
-    },
-    {
-     "src": "Cadena 3",
-     "time": "2026-12-12T15:09:41.000Z",
-     "title": "Video: cayó granizo en distintas zonas de Córdoba y sigue la alerta por tormentas en la provincia - Cadena 3 Argentina",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVluUjN6Wi1aaFhWQXMtNG1Mbk5yWU9NQ0duQ2ZENU9Jd01KdTVnZDB5WXFyNlVwV2tOaktJblVLQTNwcEdPbml0VFZyTFlkc09SNzc0LTZ4a25sX18xT2ZENElmVDJRR0I0TVZ4SzRIOUpTbVFUNGtLc1F6YUJaNXdCeFRGMXpyNVpUYlVSZlZvTXdOd1JpYmh3NUxoak9TbzVwcEo1Z1Z0amU2R2VXcW1pVHRpNWdDbHNSWUEwUmI0bGd4N1JLZWlnY1A4OXYteFNiWTFCX3puMlM20gHiAUFVX3lxTFBkV3NjQkZZTUVCR0NBU2RGazFyUkZFLWI1aDlzeFhTd3hWMTAtREpQV0RTWVBGWUlsN2owX294N3lOd2c0X1c1TmNTYXdVcV9QajVkOG9nQ1F2S2hxdGZaSW4yckpuYXRpTXVVZVJaaHh4RkZGLUVTVWRhTzlncFRpVFRSVXJtZ1hUM01NdEQ0TThhcUl6c19VUFNlaGwxTGlKWkJKVXdqdlBTbjZ2UXdoTmtEREZnb0lSREZGMEZyS3J0WXZFUFpvaWQzbzdiMnF1RGdaZUlDdDJOYmRYVGF2c3c?oc=5"
-    }
-   ]
-  },
-  {
-   "name": "Talleres",
-   "first": "2026-12-12T22:56:24.000Z",
-   "sources": [
-    {
-     "src": "eldoce",
-     "time": "2026-12-12T22:56:24.000Z",
-     "title": "Fuertes tormentas con lluvia y granizo en Córdoba: toda la provincia bajo alerta naranja - eldoce",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRGNLVmxqbmpEaEJ1eHFCaUtUWUVQTjNobmRucS12bEJmS1FYeFlUV09zVzdWWjh3TERYSlk1TnVvQkRUNHNUajRUREJaeXJURlVvY19Ha2d5UnVwbkdCRmlWLUJ0LWl3ejRfdHRDMnAyWTdiVUotc1BlX3h2QzNrVm90YU9QcnBKSHBHNHNlRVFjSDR6ZnVLM2xBSElabkUybEprOTMtUndhNS0zenJVdlQtZnF4Nks3YXhubmVsSFZwOHUtbEFz0gHbAUFVX3lxTE5vVERaM2RQUGE3bzFua3U4OExiWWZPQ2puTWllS1hyZTUwX0tzUlFHYUppU0V3aWNwNnlwSFBQOFRXTlFQNWFrcjA3TzFkNkVKWUY5MHVPWXNrWnVXaHNJTTVoT09zTjNIWmdYN3VkbzBIMm1QajZjRG1JTG5YNy1WN09wT0hRaXRuR3V6VG1xbnJZenhPN2hMcThsRloyUDVNdEI2TXV1V3ctVllyZlhoN2Q3Z29VcGpxbUY5c3hiX3ZCX3FoS3J0OFRJZlBJNkJNSktMNWpZZzFvQQ?oc=5"
-    }
-   ]
-  }
- ],
+ "updated": "2026-12-13T14:50:00.681Z",
+ "date": "2026-12-13",
+ "noticias": 4,
+ "barrios": [],
  "reportes": [
   {
-   "src": "eldoce",
-   "time": "2026-12-12T22:56:24.000Z",
-   "title": "Fuertes tormentas con lluvia y granizo en Córdoba: toda la provincia bajo alerta naranja",
-   "link": "https://eldoce.tv/actualidad/2026/12/12/fuertes-tormentas-con-lluvia-y-granizo-en-cordoba-toda-la-provincia-bajo-alerta-naranja/"
-  },
-  {
-   "src": "La Voz del Interior",
-   "time": "2026-12-12T20:07:52.000Z",
-   "title": "Cayó granizo en el centro de Córdoba y rige la alerta por tormentas: prevén ráfagas de 90 km/h",
-   "link": "https://www.lavoz.com.ar/sucesos/cayo-granizo-centro-cordoba-rige-alerta-tormentas-preven-rafagas-90-kmh_0_gGVLlGDQpm.html"
-  },
-  {
-   "src": "Cba24n",
-   "time": "2026-12-12T13:56:18.000Z",
-   "title": "Cayó granizo en la ciudad de Córdoba: hay alerta meteorológica",
-   "link": "https://www.cba24n.com.ar/cordoba/cayo-granizo-en-la-ciudad-de-cordoba--hay-alerta-meteorologica_a6b1d4bc853d65efa966ac580"
+   "src": "Cadena 3",
+   "time": "2026-12-13T11:18:00.000Z",
+   "title": "Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas fuertes en Córdoba y 18 provincias",
+   "link": "https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-fuertes-en-cordoba-y-18-provincias_621294"
   },
   {
    "src": "Cadena 3",
-   "time": "2026-12-12T15:09:41.000Z",
-   "title": "Video: cayó granizo en distintas zonas de Córdoba y sigue la alerta por tormentas en la provincia",
-   "link": "https://www.cadena3.com/noticia/sociedad/video-cayo-granizo-en-distintas-zonas-de-cordoba-y-sigue-la-alerta-por-tormentas-en-la-provincia_621507"
-  },
-  {
-   "src": "Cadena 3",
-   "time": "2026-12-12T14:35:45.000Z",
-   "title": "Cayó granizo en pleno centro de Córdoba y persiste la alerta por tormentas en toda la provincia",
-   "link": "https://www.cadena3.com/amp/noticia/sociedad/cayo-granizo-en-pleno-centro-de-cordoba-y-persiste-la-alerta-por-tormentas-en-toda-la-provincia_621507"
+   "time": "2026-12-13T03:17:04.000Z",
+   "title": "Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas en Córdoba y 14 provincias",
+   "link": "https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-en-cordoba-y-14-provincias_621294"
   }
  ],
  "debug": [
-  "Google Noticias 200 49",
-  "* eldoce: Fuertes tormentas con lluvia y granizo en Córdoba: toda la provincia bajo alerta naranja - -> https://eldoce.tv/actualidad/2026/12/12/fuertes-tormentas-con-lluvia-y-granizo-en-cordoba-toda-la-provincia-bajo-alerta-naranja/ (8 párrafos)",
-  "* La Voz del Interior: Cayó granizo en el centro de Córdoba y rige la alerta por tormentas: prevén ráfagas de 90  -> https://www.lavoz.com.ar/sucesos/cayo-granizo-centro-cordoba-rige-alerta-tormentas-preven-rafagas-90-kmh_0_gGVLlGDQpm.html (17 párrafos)",
-  "* Cba24n: Cayó granizo en la ciudad de Córdoba: hay alerta meteorológica - Cba24n -> https://www.cba24n.com.ar/cordoba/cayo-granizo-en-la-ciudad-de-cordoba--hay-alerta-meteorologica_a6b1d4bc853d65efa966ac580 (0 párrafos)",
-  "* Cadena 3 Argentina: Video: cayó granizo en distintas zonas de Córdoba y sigue la alerta por tormentas en la pr -> https://www.cadena3.com/noticia/sociedad/video-cayo-granizo-en-distintas-zonas-de-cordoba-y-sigue-la-alerta-por-tormentas-en-la-provincia_621507 (69 párrafos)",
-  "* Cadena 3 Argentina: Cayó granizo en pleno centro de Córdoba y persiste la alerta por tormentas en toda la prov -> https://www.cadena3.com/amp/noticia/sociedad/cayo-granizo-en-pleno-centro-de-cordoba-y-persiste-la-alerta-por-tormentas-en-toda-la-provincia_621507 (23 párrafos)",
-  "Google Noticias 200 6",
-  "* La Voz del Interior: Cayó granizo en el centro de Córdoba y rige la alerta por tormentas: prevén ráfagas de 90  -> https://www.lavoz.com.ar/sucesos/cayo-granizo-centro-cordoba-rige-alerta-tormentas-preven-rafagas-90-kmh_0_gGVLlGDQpm.html (17 párrafos)",
-  "* Cadena 3 Argentina: Video: cayó granizo en distintas zonas de Córdoba y sigue la alerta por tormentas en la pr -> https://www.cadena3.com/noticia/sociedad/video-cayo-granizo-en-distintas-zonas-de-cordoba-y-sigue-la-alerta-por-tormentas-en-la-provincia_621507 (69 párrafos)",
-  "* Cba24n: Cayó granizo en la ciudad de Córdoba: hay alerta meteorológica - Cba24n -> https://www.cba24n.com.ar/cordoba/cayo-granizo-en-la-ciudad-de-cordoba--hay-alerta-meteorologica_a6b1d4bc853d65efa966ac580 (0 párrafos)",
+  "Google Noticias 200 50",
+  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas fuertes en Córdoba y 18 p -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-fuertes-en-cordoba-y-18-provincias_621294 (74 párrafos)",
+  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas en Córdoba y 14 provincia -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-en-cordoba-y-14-provincias_621294 (74 párrafos)",
+  "Google Noticias 200 12",
   "Google Noticias 200 100",
-  "* Cadena 3 Argentina: Video: cayó granizo en distintas zonas de Córdoba y sigue la alerta por tormentas en la pr -> https://www.cadena3.com/noticia/sociedad/video-cayo-granizo-en-distintas-zonas-de-cordoba-y-sigue-la-alerta-por-tormentas-en-la-provincia_621507 (69 párrafos)",
-  "* eldoce: Fuertes tormentas con lluvia y granizo en Córdoba: toda la provincia bajo alerta naranja - -> https://eldoce.tv/actualidad/2026/12/12/fuertes-tormentas-con-lluvia-y-granizo-en-cordoba-toda-la-provincia-bajo-alerta-naranja/ (8 párrafos)",
-  "* La Voz del Interior: Cayó granizo en el centro de Córdoba y rige la alerta por tormentas: prevén ráfagas de 90  -> https://www.lavoz.com.ar/sucesos/cayo-granizo-centro-cordoba-rige-alerta-tormentas-preven-rafagas-90-kmh_0_gGVLlGDQpm.html (17 párrafos)",
-  "* Cba24n: Cayó granizo en la ciudad de Córdoba: hay alerta meteorológica - Cba24n -> https://www.cba24n.com.ar/cordoba/cayo-granizo-en-la-ciudad-de-cordoba--hay-alerta-meteorologica_a6b1d4bc853d65efa966ac580 (0 párrafos)",
-  "Google Noticias 200 15"
+  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas fuertes en Córdoba y 18 p -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-fuertes-en-cordoba-y-18-provincias_621294 (74 párrafos)",
+  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas en Córdoba y 14 provincia -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-en-cordoba-y-14-provincias_621294 (74 párrafos)",
+  "Google Noticias 200 9"
  ]
 }
