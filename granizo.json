@@ -1,30 +1,13 @@
 {
- "updated": "2026-12-13T14:50:00.681Z",
- "date": "2026-12-13",
- "noticias": 4,
+ "updated": "2026-12-14T05:27:12.287Z",
+ "date": "2026-12-14",
+ "noticias": 0,
  "barrios": [],
- "reportes": [
-  {
-   "src": "Cadena 3",
-   "time": "2026-12-13T11:18:00.000Z",
-   "title": "Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas fuertes en Córdoba y 18 provincias",
-   "link": "https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-fuertes-en-cordoba-y-18-provincias_621294"
-  },
-  {
-   "src": "Cadena 3",
-   "time": "2026-12-13T03:17:04.000Z",
-   "title": "Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas en Córdoba y 14 provincias",
-   "link": "https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-en-cordoba-y-14-provincias_621294"
-  }
- ],
+ "reportes": [],
  "debug": [
-  "Google Noticias 200 50",
-  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas fuertes en Córdoba y 18 p -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-fuertes-en-cordoba-y-18-provincias_621294 (74 párrafos)",
-  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas en Córdoba y 14 provincia -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-en-cordoba-y-14-provincias_621294 (74 párrafos)",
-  "Google Noticias 200 12",
+  "Google Noticias 429 0",
+  "Google Noticias 200 9",
   "Google Noticias 200 100",
-  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas fuertes en Córdoba y 18 p -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-fuertes-en-cordoba-y-18-provincias_621294 (74 párrafos)",
-  "* Cadena 3 Argentina: Granizo, lluvias intensas y ráfagas: rigen alertas por tormentas en Córdoba y 14 provincia -> https://www.cadena3.com/noticia/clima/granizo-lluvias-intensas-y-rafagas-rigen-alertas-por-tormentas-en-cordoba-y-14-provincias_621294 (74 párrafos)",
-  "Google Noticias 200 9"
+  "Google Noticias 429 0"
  ]
 }
