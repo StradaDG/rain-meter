@@ -1,13 +1,49 @@
 {
- "updated": "2026-12-17T06:54:04.435Z",
+ "updated": "2026-12-17T13:59:25.880Z",
  "date": "2026-12-17",
- "noticias": 0,
- "barrios": [],
- "reportes": [],
+ "noticias": 4,
+ "barrios": [
+  {
+   "name": "Observatorio",
+   "first": "2026-12-17T11:43:50.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2026-12-17T11:43:50.000Z",
+     "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzFSbTZYWHRjcG9kNGhEczQ5ZERyY3hPdWNHRFF6c1ctaE9kM2JGZjlrR2Y5R2VVQk9lVGcyTXJoNlJVWnhlY3NoOGxEbi1lUDlXRjN3ZENKQi1sbFUweC1XOXBVVlU3NmhfcU5QTlNaMl85NXdfbUFrNjZ0U2xfNXR6MUJfR2wzMjRXRnJwRUY3bkNLMzJfZ1AwSDUtdWpJTEFTbS1nTERjeDZoVVhIXzFn?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "Carlos Paz",
+   "first": "2026-12-17T11:43:50.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2026-12-17T11:43:50.000Z",
+     "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzFSbTZYWHRjcG9kNGhEczQ5ZERyY3hPdWNHRFF6c1ctaE9kM2JGZjlrR2Y5R2VVQk9lVGcyTXJoNlJVWnhlY3NoOGxEbi1lUDlXRjN3ZENKQi1sbFUweC1XOXBVVlU3NmhfcU5QTlNaMl85NXdfbUFrNjZ0U2xfNXR6MUJfR2wzMjRXRnJwRUY3bkNLMzJfZ1AwSDUtdWpJTEFTbS1nTERjeDZoVVhIXzFn?oc=5"
+    }
+   ]
+  }
+ ],
+ "reportes": [
+  {
+   "src": "Vía País",
+   "time": "2026-12-17T11:43:50.000Z",
+   "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo",
+   "link": "https://viapais.com.ar/cordoba/clima-cordoba-jueves-17-diciembre-rigen-alertas-calor-tormentas_0_kEjVYuPvXo.html"
+  }
+ ],
  "debug": [
-  "Google Noticias 200 29",
+  "Google Noticias 200 35",
+  "- Perfil: Alerta por tormentas en Córdoba: prevén granizo, ráfagas y fuertes lluvias para este jueve (pronóstico, se ignora)",
+  "* Vía País: Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-jueves-17-diciembre-rigen-alertas-calor-tormentas_0_kEjVYuPvXo.html (14 párrafos)",
   "Google Noticias 200 0",
-  "Google Noticias 200 19",
-  "Google Noticias 200 1"
+  "Google Noticias 200 36",
+  "- Perfil: Alerta por tormentas en Córdoba: prevén granizo, ráfagas y fuertes lluvias para este jueve (pronóstico, se ignora)",
+  "Google Noticias 200 3",
+  "* Vía País: Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-jueves-17-diciembre-rigen-alertas-calor-tormentas_0_kEjVYuPvXo.html (14 párrafos)"
  ]
 }
