@@ -1,71 +1,13 @@
 {
- "updated": "2026-12-18T01:57:21.325Z",
- "date": "2026-12-17",
- "noticias": 14,
- "barrios": [
-  {
-   "name": "Observatorio",
-   "first": "2026-12-17T11:43:50.000Z",
-   "sources": [
-    {
-     "src": "Vía País",
-     "time": "2026-12-17T11:43:50.000Z",
-     "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzFSbTZYWHRjcG9kNGhEczQ5ZERyY3hPdWNHRFF6c1ctaE9kM2JGZjlrR2Y5R2VVQk9lVGcyTXJoNlJVWnhlY3NoOGxEbi1lUDlXRjN3ZENKQi1sbFUweC1XOXBVVlU3NmhfcU5QTlNaMl85NXdfbUFrNjZ0U2xfNXR6MUJfR2wzMjRXRnJwRUY3bkNLMzJfZ1AwSDUtdWpJTEFTbS1nTERjeDZoVVhIXzFn?oc=5"
-    }
-   ]
-  },
-  {
-   "name": "Carlos Paz",
-   "first": "2026-12-17T11:43:50.000Z",
-   "sources": [
-    {
-     "src": "Vía País",
-     "time": "2026-12-17T11:43:50.000Z",
-     "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTzFSbTZYWHRjcG9kNGhEczQ5ZERyY3hPdWNHRFF6c1ctaE9kM2JGZjlrR2Y5R2VVQk9lVGcyTXJoNlJVWnhlY3NoOGxEbi1lUDlXRjN3ZENKQi1sbFUweC1XOXBVVlU3NmhfcU5QTlNaMl85NXdfbUFrNjZ0U2xfNXR6MUJfR2wzMjRXRnJwRUY3bkNLMzJfZ1AwSDUtdWpJTEFTbS1nTERjeDZoVVhIXzFn?oc=5"
-    }
-   ]
-  }
- ],
- "reportes": [
-  {
-   "src": "Cba24n",
-   "time": "2026-12-17T21:42:40.000Z",
-   "title": "Tormentas en Córdoba: cayó granizo en el interior y rige alerta naranja en la capital",
-   "link": "https://www.cba24n.com.ar/cordoba/tormentas-en-cordoba--cayo-granizo-en-el-interior-y-rige-alerta-naranja-en-la-capital_a6b24535a37f96dc193b25c8b"
-  },
-  {
-   "src": "eldoce",
-   "time": "2026-12-17T21:49:45.000Z",
-   "title": "Video: una localidad de Córdoba quedó cubierta de blanco por el granizo",
-   "link": "https://eldoce.tv/videos/actualidad/2026/12/17/video-una-localidad-de-cordoba-quedo-cubierta-de-blanco-por-le-granizo/"
-  },
-  {
-   "src": "Vía País",
-   "time": "2026-12-17T11:43:50.000Z",
-   "title": "Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo",
-   "link": "https://viapais.com.ar/cordoba/clima-cordoba-jueves-17-diciembre-rigen-alertas-calor-tormentas_0_kEjVYuPvXo.html"
-  }
- ],
+ "updated": "2026-12-18T07:56:18.625Z",
+ "date": "2026-12-18",
+ "noticias": 0,
+ "barrios": [],
+ "reportes": [],
  "debug": [
-  "Google Noticias 200 53",
-  "- La Voz del Interior: Alerta naranja en Córdoba: cayó granizo en Villa Ascasubi y Tancacha e informaron importan (pronóstico, se ignora)",
-  "* Cba24n: Tormentas en Córdoba: cayó granizo en el interior y rige alerta naranja en la capital - Cb -> https://www.cba24n.com.ar/cordoba/tormentas-en-cordoba--cayo-granizo-en-el-interior-y-rige-alerta-naranja-en-la-capital_a6b24535a37f96dc193b25c8b (0 párrafos)",
-  "- Vía País: Alerta en Córdoba: el temporal con granizo avanza y está llegando a la Capital - Vía País (pronóstico, se ignora)",
-  "- Perfil: Alerta por tormentas en Córdoba: prevén granizo, ráfagas y fuertes lluvias para este jueve (pronóstico, se ignora)",
-  "* eldoce: Video: una localidad de Córdoba quedó cubierta de blanco por el granizo - eldoce -> https://eldoce.tv/videos/actualidad/2026/12/17/video-una-localidad-de-cordoba-quedo-cubierta-de-blanco-por-le-granizo/ (0 párrafos)",
-  "* Vía País: Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-jueves-17-diciembre-rigen-alertas-calor-tormentas_0_kEjVYuPvXo.html (14 párrafos)",
-  "Google Noticias 200 7",
-  "* Cba24n: Tormentas en Córdoba: cayó granizo en el interior y rige alerta naranja en la capital - Cb -> https://www.cba24n.com.ar/cordoba/tormentas-en-cordoba--cayo-granizo-en-el-interior-y-rige-alerta-naranja-en-la-capital_a6b24535a37f96dc193b25c8b (0 párrafos)",
-  "- La Voz del Interior: Alerta naranja en Córdoba: cayó granizo en Villa Ascasubi y Tancacha e informaron importan (pronóstico, se ignora)",
+  "Google Noticias 200 48",
+  "Google Noticias 200 10",
   "Google Noticias 200 100",
-  "- La Voz del Interior: Alerta naranja en Córdoba: cayó granizo en Villa Ascasubi y Tancacha e informaron importan (pronóstico, se ignora)",
-  "* eldoce: Video: una localidad de Córdoba quedó cubierta de blanco por el granizo - eldoce -> https://eldoce.tv/videos/actualidad/2026/12/17/video-una-localidad-de-cordoba-quedo-cubierta-de-blanco-por-le-granizo/ (0 párrafos)",
-  "- Perfil: Alerta por tormentas en Córdoba: prevén granizo, ráfagas y fuertes lluvias para este jueve (pronóstico, se ignora)",
-  "* Cba24n: Tormentas en Córdoba: cayó granizo en el interior y rige alerta naranja en la capital - Cb -> https://www.cba24n.com.ar/cordoba/tormentas-en-cordoba--cayo-granizo-en-el-interior-y-rige-alerta-naranja-en-la-capital_a6b24535a37f96dc193b25c8b (0 párrafos)",
-  "Google Noticias 200 23",
-  "* Vía País: Clima en Córdoba: a qué hora llega la tormenta con probabilidad de granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-jueves-17-diciembre-rigen-alertas-calor-tormentas_0_kEjVYuPvXo.html (14 párrafos)",
-  "- Vía País: Alerta en Córdoba: el temporal con granizo avanza y está llegando a la Capital - Vía País (pronóstico, se ignora)"
+  "Google Noticias 200 21"
  ]
 }
