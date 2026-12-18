@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-18T07:56:18.625Z",
+ "updated": "2026-12-18T14:46:40.431Z",
  "date": "2026-12-18",
- "noticias": 0,
+ "noticias": 4,
  "barrios": [],
  "reportes": [],
  "debug": [
-  "Google Noticias 200 48",
-  "Google Noticias 200 10",
-  "Google Noticias 200 100",
-  "Google Noticias 200 21"
+  "Google Noticias 200 47",
+  "- La Voz del Interior: Alerta naranja en Córdoba por tormentas, vientos fuertes y caída de granizo este viernes 1 (pronóstico, se ignora)",
+  "- Perfil: Alerta por tormentas severas en Córdoba: prevén lluvia, granizo y fuertes ráfagas para est (pronóstico, se ignora)",
+  "- Cadena 3 Argentina: Alerta meteorológica por tormentas y granizo en Córdoba y el Litoral argentino - Cadena 3  (pronóstico, se ignora)",
+  "Google Noticias 200 9",
+  "- La Voz del Interior: Alerta naranja en Córdoba por tormentas, vientos fuertes y caída de granizo este viernes 1 (pronóstico, se ignora)",
+  "Google Noticias 429 0",
+  "Google Noticias 200 28"
  ]
 }
