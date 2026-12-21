@@ -1,13 +1,15 @@
 {
- "updated": "2026-12-21T04:16:44.352Z",
+ "updated": "2026-12-21T12:11:13.730Z",
  "date": "2026-12-21",
- "noticias": 0,
+ "noticias": 2,
  "barrios": [],
  "reportes": [],
  "debug": [
-  "Google Noticias 200 23",
+  "Google Noticias 200 37",
+  "- Perfil: Alerta por tormentas fuertes en Córdoba: prevén granizo y ráfagas de hasta 90 km/h para es (pronóstico, se ignora)",
   "Google Noticias 200 0",
   "Google Noticias 200 100",
-  "Google Noticias 200 9"
+  "- Perfil: Alerta por tormentas fuertes en Córdoba: prevén granizo y ráfagas de hasta 90 km/h para es (pronóstico, se ignora)",
+  "Google Noticias 200 10"
  ]
 }
