@@ -508,10 +508,10 @@ function renderAlert(){
     if(!w||lv>w.lv||(lv===w.lv&&h.hs>w.h.hs)) w={lv,h,d}}
   const NAME=["Alerta verde","Alerta naranja","Alerta roja"];
   const sub=w.lv===0?"Sin riesgo de granizo ni lluvia fuerte en las próximas 12 h"
-    :`${w.d.p.name} · desde las ${hhmm(w.h.t)} · ${[w.h.hl?"granizo":"",w.h.rl?"lluvia fuerte":""].filter(Boolean).join(" y ")}`;
+    :`${w.d.p.name} · ${w.h.t>Date.now()?"posible desde las "+hhmm(w.h.t):"ahora"} · ${[w.h.hl?"granizo":"",w.h.rl?"lluvia fuerte":""].filter(Boolean).join(" y ")}`;
   box.className="alert a"+w.lv;
   box.innerHTML=`${ic(w.lv===2?"storm":w.lv===1?"hail":"ok",48)}<div class="txt"><span class="lvl">${NAME[w.lv]}</span><span class="sub">${sub}</span></div>
-    <div class="pct"><b>${w.h.hs}%</b><span>Prob. granizo</span></div><span class="hn tick" id="tick"></span>`;
+    <div class="pct"><b>${w.h.hs}%</b><span>${w.h.t>Date.now()?"Riesgo "+hhmm(w.h.t):"Riesgo ahora"}</span></div><span class="hn tick" id="tick"></span>`;
   showTick();
 }
 /* --- Render --- */

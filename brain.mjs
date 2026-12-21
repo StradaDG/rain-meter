@@ -122,7 +122,15 @@ export function fuse({ PLACES, hailScore, models, smn, glm, now = Date.now() }) 
       const signals = [ens >= 30, smnF >= 30, rayF >= 30].filter(Boolean).length;
       let pr = Math.max(ens, smnF, rayF) + (signals >= 2 ? 10 : 0) + (signals >= 3 ? 5 : 0);
       pr = Math.min(99, Math.round(pr));
-      hours.push({ t, p: pr, ens, agree, n: S.length, mod, smn: smnF, smnR, smnTxt, ray: rayF, rayTxt });
+      // Freno de falsas alarmas: sin confirmación real (aviso a corto plazo o rayos) no hay rojo,
+      // y si no hay ni un rayo a 100 km, la próxima hora queda en verde.
+      const acpNow = A.some(a => a.acp && a.on < t + 36e5 && a.exp > t);
+      const rays = glmFresh && G && k <= 1;
+      let cap = 99;
+      if (!acpNow && !(rays && G.now.r50 > 0)) cap = rays && G.now.r100 === 0 ? 20 : 50;
+      const watch = pr > cap;
+      pr = Math.min(pr, cap);
+      hours.push({ watch, t, p: pr, ens, agree, n: S.length, mod, smn: smnF, smnR, smnTxt, ray: rayF, rayTxt });
     }
     out.places[p.id] = { hours, smn: A.map(({ link, ...a }) => a), glm: G || null, glmFresh: !!glmFresh, models: Object.keys(M).length };
   });
