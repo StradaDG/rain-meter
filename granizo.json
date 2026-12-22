@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-22T09:52:52.451Z",
+ "updated": "2026-12-22T17:24:42.760Z",
  "date": "2026-12-22",
- "noticias": 0,
+ "noticias": 4,
  "barrios": [],
  "reportes": [],
  "debug": [
-  "Google Noticias 200 47",
-  "Google Noticias 200 8",
+  "Google Noticias 200 52",
+  "- La Voz del Interior: Alerta a corto plazo por tormentas fuertes y caída granizo para 9 departamentos de Córdoba (pronóstico, se ignora)",
+  "- Perfil: Alerta por tormentas en Córdoba: nueve departamentos bajo aviso por fuertes vientos y gran (pronóstico, se ignora)",
+  "Google Noticias 200 9",
   "Google Noticias 200 100",
-  "Google Noticias 200 31"
+  "- Perfil: Alerta por tormentas en Córdoba: nueve departamentos bajo aviso por fuertes vientos y gran (pronóstico, se ignora)",
+  "- La Voz del Interior: Alerta a corto plazo por tormentas fuertes y caída granizo para 9 departamentos de Córdoba (pronóstico, se ignora)",
+  "Google Noticias 200 22"
  ]
 }
