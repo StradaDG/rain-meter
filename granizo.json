@@ -1,13 +1,57 @@
 {
- "updated": "2026-12-23T09:38:09.267Z",
+ "updated": "2026-12-23T17:03:09.827Z",
  "date": "2026-12-23",
- "noticias": 0,
- "barrios": [],
- "reportes": [],
+ "noticias": 12,
+ "barrios": [
+  {
+   "name": "Carlos Paz",
+   "first": "2026-12-23T11:53:26.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2026-12-23T11:53:26.000Z",
+     "title": "Clima en Córdoba: dónde rige alerta por tormentas con granizo - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2FqU3pvSFRyMjNlaHNZTkxDZVI2NkpVWld6ajAtTmtWdXFSWmYzSnAwWDBJcmo0ZFY5RlE4QWlXUW9MUW5IV3dFdjF1QXRzMW91QWQydXJsQmh0WTRUNVdPRWFxbms1X0drTEdXZk82OXQ0bTg1R20tM3ZtQUFsVm4zVm9fVUNfcmRXYWpzVkFxd2JGSW5UQUNNekxyWG9CVTk4NUhOMTVUbGs?oc=5"
+    }
+   ]
+  }
+ ],
+ "reportes": [
+  {
+   "src": "Cadena 3",
+   "time": "2026-12-23T16:08:10.000Z",
+   "title": "Córdoba, bajo alerta por tormentas: el SMN advierte por granizo y lluvias de hasta 180 milímetros",
+   "link": "https://www.cadena3.com/noticia/clima/cordoba-bajo-alerta-por-tormentas-el-smn-advierte-por-granizo-y-lluvias-de-hasta-180-milimetros_624299"
+  },
+  {
+   "src": "Vía País",
+   "time": "2026-12-23T11:53:26.000Z",
+   "title": "Clima en Córdoba: dónde rige alerta por tormentas con granizo",
+   "link": "https://viapais.com.ar/cordoba/clima-cordoba-anunciaron-tormentas-granizo-rafagas-100-kmh_0_EjZmbm38qF.html"
+  },
+  {
+   "src": "Cba24n",
+   "time": "2026-12-23T10:37:48.000Z",
+   "title": "Córdoba: de la humedad a un alerta por tormentas, granizo y abundantes lluvias",
+   "link": "https://www.cba24n.com.ar/cordoba/cordoba--de-la-humedad-a-un-alerta-por-tormentas--granizo-y-abundantes-lluvias_a6b2b983d5cdb473d16e60c6d?output"
+  }
+ ],
  "debug": [
   "Google Noticias 200 53",
-  "Google Noticias 200 7",
+  "- La Voz del Interior: Alerta a corto plazo por tormentas fuertes y caída de granizo en 6 departamentos de Córdob (pronóstico, se ignora)",
+  "- Perfil: Tormentas fuertes y posible granizo en Córdoba: qué zonas están bajo alerta y hasta qué ho (pronóstico, se ignora)",
+  "* Cadena 3 Argentina: Córdoba, bajo alerta por tormentas: el SMN advierte por granizo y lluvias de hasta 180 mil -> https://www.cadena3.com/noticia/clima/cordoba-bajo-alerta-por-tormentas-el-smn-advierte-por-granizo-y-lluvias-de-hasta-180-milimetros_624299 (88 párrafos)",
+  "- Cba24n: Alerta en Córdoba: advierten por tormentas, granizo y abundantes lluvias - Cba24n (pronóstico, se ignora)",
+  "* Vía País: Clima en Córdoba: dónde rige alerta por tormentas con granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-anunciaron-tormentas-granizo-rafagas-100-kmh_0_EjZmbm38qF.html (20 párrafos)",
+  "* Cba24n: Córdoba: de la humedad a un alerta por tormentas, granizo y abundantes lluvias - Cba24n -> https://www.cba24n.com.ar/cordoba/cordoba--de-la-humedad-a-un-alerta-por-tormentas--granizo-y-abundantes-lluvias_a6b2b983d5cdb473d16e60c6d?output (0 párrafos)",
+  "Google Noticias 200 6",
   "Google Noticias 200 100",
-  "Google Noticias 200 18"
+  "* Cadena 3 Argentina: Córdoba, bajo alerta por tormentas: el SMN advierte por granizo y lluvias de hasta 180 mil -> https://www.cadena3.com/noticia/clima/cordoba-bajo-alerta-por-tormentas-el-smn-advierte-por-granizo-y-lluvias-de-hasta-180-milimetros_624299 (88 párrafos)",
+  "- Perfil: Tormentas fuertes y posible granizo en Córdoba: qué zonas están bajo alerta y hasta qué ho (pronóstico, se ignora)",
+  "- La Voz del Interior: Alerta a corto plazo por tormentas fuertes y caída de granizo en 6 departamentos de Córdob (pronóstico, se ignora)",
+  "- Cba24n: Alerta en Córdoba: advierten por tormentas, granizo y abundantes lluvias - Cba24n (pronóstico, se ignora)",
+  "* Cba24n: Córdoba: de la humedad a un alerta por tormentas, granizo y abundantes lluvias - Cba24n -> https://www.cba24n.com.ar/cordoba/cordoba--de-la-humedad-a-un-alerta-por-tormentas--granizo-y-abundantes-lluvias_a6b2b983d5cdb473d16e60c6d?output (0 párrafos)",
+  "Google Noticias 200 18",
+  "* Vía País: Clima en Córdoba: dónde rige alerta por tormentas con granizo - Vía País -> https://viapais.com.ar/cordoba/clima-cordoba-anunciaron-tormentas-granizo-rafagas-100-kmh_0_EjZmbm38qF.html (20 párrafos)"
  ]
 }
