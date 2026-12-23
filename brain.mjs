@@ -128,6 +128,9 @@ export function fuse({ PLACES, hailScore, models, smn, glm, now = Date.now() }) 
       const rays = glmFresh && G && k <= 1;
       let cap = 99;
       if (!acpNow && !(rays && G.now.r50 > 0)) cap = rays && G.now.r100 === 0 ? 20 : 50;
+      // Los modelos solos no alcanzan: sin alerta del SMN ni rayos a 100 km, queda en verde.
+      // (Si el SMN no respondió, no se aplica.)
+      if (smn && !acpNow && smnF === 0 && !(rays && G.now.r100 > 0)) cap = Math.min(cap, 25);
       const watch = pr > cap;
       pr = Math.min(pr, cap);
       hours.push({ watch, t, p: pr, ens, agree, n: S.length, mod, smn: smnF, smnR, smnTxt, ray: rayF, rayTxt });
