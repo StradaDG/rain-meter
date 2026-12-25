@@ -1,15 +1,17 @@
 {
- "updated": "2026-12-25T17:07:23.089Z",
+ "updated": "2026-12-25T22:03:57.804Z",
  "date": "2026-12-25",
- "noticias": 2,
+ "noticias": 4,
  "barrios": [],
  "reportes": [],
  "debug": [
-  "Google Noticias 200 31",
+  "Google Noticias 200 30",
   "- La Voz del Interior: Alerta por tormentas en Córdoba en Navidad: prevén granizo, lluvias intensas y fuertes ráf (pronóstico, se ignora)",
+  "* Vía País: Confirmaron un brusco cambio de tiempo para Córdoba: cuándo llegan las tormentas con proba -> sin URL",
   "Google Noticias 200 0",
-  "Google Noticias 200 100",
+  "Google Noticias 200 56",
   "- La Voz del Interior: Alerta por tormentas en Córdoba en Navidad: prevén granizo, lluvias intensas y fuertes ráf (pronóstico, se ignora)",
-  "Google Noticias 200 3"
+  "Google Noticias 200 3",
+  "* Vía País: Confirmaron un brusco cambio de tiempo para Córdoba: cuándo llegan las tormentas con proba -> sin URL"
  ]
 }
