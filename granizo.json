@@ -1,13 +1,15 @@
 {
- "updated": "2026-12-25T09:56:19.031Z",
+ "updated": "2026-12-25T17:07:23.089Z",
  "date": "2026-12-25",
- "noticias": 0,
+ "noticias": 2,
  "barrios": [],
  "reportes": [],
  "debug": [
-  "Google Noticias 200 30",
-  "Google Noticias 200 1",
+  "Google Noticias 200 31",
+  "- La Voz del Interior: Alerta por tormentas en Córdoba en Navidad: prevén granizo, lluvias intensas y fuertes ráf (pronóstico, se ignora)",
+  "Google Noticias 200 0",
   "Google Noticias 200 100",
-  "Google Noticias 200 4"
+  "- La Voz del Interior: Alerta por tormentas en Córdoba en Navidad: prevén granizo, lluvias intensas y fuertes ráf (pronóstico, se ignora)",
+  "Google Noticias 200 3"
  ]
 }
