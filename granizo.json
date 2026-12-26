@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-26T15:50:22.855Z",
+ "updated": "2026-12-26T19:56:58.491Z",
  "date": "2026-12-26",
  "noticias": 1,
- "barrios": [],
+ "barrios": [
+  {
+   "name": "Alta Gracia",
+   "first": "2026-12-26T12:55:05.000Z",
+   "sources": [
+    {
+     "src": "Cadena 3",
+     "time": "2026-12-26T12:55:05.000Z",
+     "title": "Árboles caídos, techos volados y granizo: lo que dejó el paso del temporal en Córdoba - Cadena 3 Argentina",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNkd0c1RCRzhHNzlHakxnb3pMdkZZVENXQ0lhNURJUUFmRFhydEFheEJlSVU1V1RZOGhRUWFUV3Z5UjlIa18yb2lNSzBZMlUtZjFjZmMwMDJDSmtwcW1DTXhfc1l0Z2s3S0Z6M255dGZaWWI1UHBmUl9xRTBROEN6VkJhdjlvbVNTTFE1cUVyRUp1aEswOTJBWE0za0ZrUTBjVUdLWWZTLXR5ZzE4MGxuX3pXRFc4SHcwenk0SW50V09EMkdaR0NwVl9PSDgybGhzT0dvTzBHTUUtTXI10gHiAUFVX3lxTE55WEJ2RTEycHNGY05uZ2xQdlNweFJNSXFUek92YkpwbC1zWTg1Z1pOR05yLVdkLTNLTTZlY0NnQzIwV01tblNnZ1d4cHFnUkU3YmpjeEM3cjVFdloxNXdBZHJ5RUk4YXFDWlJWVk5sNmVzb19qWVczYVJTRjJvOC1mQm5nRDJZY09kdVlNZk92QVg3MFU0MlRuT094cHdzbWctem5WS0tIMWgxaDFoMVpCMjJWTk5iWUVKeFhBd2YxVDRmTXZUWjA4VnJhZFQ2UW8wNU5nSXNrQkNhZTZIdzVrb3c?oc=5"
+    }
+   ]
+  }
+ ],
  "reportes": [
   {
    "src": "Cadena 3",
@@ -12,10 +25,10 @@
   }
  ],
  "debug": [
-  "Google Noticias 200 44",
+  "Google Noticias 200 43",
   "Google Noticias 200 7",
   "Google Noticias 200 100",
   "* Cadena 3 Argentina: Árboles caídos, techos volados y granizo: lo que dejó el paso del temporal en Córdoba - Ca -> https://www.cadena3.com/noticia/una-manana-para-todos/arboles-caidos-techos-volados-y-granizo-lo-que-dejo-el-paso-del-temporal-en-cordoba_625096 (72 párrafos)",
-  "Google Noticias 200 4"
+  "Google Noticias 200 10"
  ]
 }
