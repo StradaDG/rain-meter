@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-26T09:28:33.314Z",
+ "updated": "2026-12-26T15:50:22.855Z",
  "date": "2026-12-26",
- "noticias": 0,
+ "noticias": 1,
  "barrios": [],
- "reportes": [],
+ "reportes": [
+  {
+   "src": "Cadena 3",
+   "time": "2026-12-26T12:55:05.000Z",
+   "title": "Árboles caídos, techos volados y granizo: lo que dejó el paso del temporal en Córdoba",
+   "link": "https://www.cadena3.com/noticia/una-manana-para-todos/arboles-caidos-techos-volados-y-granizo-lo-que-dejo-el-paso-del-temporal-en-cordoba_625096"
+  }
+ ],
  "debug": [
-  "Google Noticias 200 38",
-  "Google Noticias 200 4",
+  "Google Noticias 200 44",
+  "Google Noticias 200 7",
   "Google Noticias 200 100",
-  "Google Noticias 200 6"
+  "* Cadena 3 Argentina: Árboles caídos, techos volados y granizo: lo que dejó el paso del temporal en Córdoba - Ca -> https://www.cadena3.com/noticia/una-manana-para-todos/arboles-caidos-techos-volados-y-granizo-lo-que-dejo-el-paso-del-temporal-en-cordoba_625096 (72 párrafos)",
+  "Google Noticias 200 4"
  ]
 }
