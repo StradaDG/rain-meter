@@ -1,15 +1,37 @@
 {
- "updated": "2026-12-28T19:48:32.092Z",
+ "updated": "2026-12-29T02:46:56.239Z",
  "date": "2026-12-28",
- "noticias": 2,
- "barrios": [],
- "reportes": [],
+ "noticias": 4,
+ "barrios": [
+  {
+   "name": "Observatorio",
+   "first": "2026-12-28T20:44:18.000Z",
+   "sources": [
+    {
+     "src": "Cadena 3",
+     "time": "2026-12-28T20:44:18.000Z",
+     "title": "Prevén tormentas, granizo y ráfagas de hasta 90 km/h en Córdoba - Cadena 3 Argentina",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEhrUGdzNVRLdk00T2UxdWdBNjFwa2VVVFZxUHlPMFE5NUV3Z3hja2VfYjNGdHVUdnNJbTd5aUVZcDlfX1AwUURhYUFIUWZyS1VqU1FGUkxURzFkSkQ4b0NCYlVYN0lmdTE2YlB4dlBvenJNTm8yaG4zS1FkdGNFQjV0QmRYMEV3ZVp3TnNwVi1EUmZJNmxWejkzZXhHaUJ3ZFVDMXB2bHZJQdIBrwFBVV95cUxQSDZoS21aR1pLUFMwMzFqZzVsV3E5ZWRnaWdjRUF3M3AxUzRBbEVJZ3lZYXRUQ3hrSk45dVNwbmVFYjJpOHNTM0lGcUJZZkJnby1rV3Z4XzRDMm1CanFRWWZYS1NkLVk5ZU1FTGgza2tEekhqXzZTd293MzNvaF9EMXMzMW94Y2JpLWxacHc5R1ZzaU10TVZhRUx0LUN1N0s0bkh6bUJlak5ydE9rM0Vz?oc=5"
+    }
+   ]
+  }
+ ],
+ "reportes": [
+  {
+   "src": "Cadena 3",
+   "time": "2026-12-28T20:44:18.000Z",
+   "title": "Prevén tormentas, granizo y ráfagas de hasta 90 km/h en Córdoba",
+   "link": "https://www.cadena3.com/noticia/clima/preven-tormentas-granizo-y-rafagas-de-hasta-90-kmh-en-cordoba_625658"
+  }
+ ],
  "debug": [
-  "Google Noticias 200 19",
+  "Google Noticias 200 20",
+  "* Cadena 3 Argentina: Prevén tormentas, granizo y ráfagas de hasta 90 km/h en Córdoba - Cadena 3 Argentina -> https://www.cadena3.com/noticia/clima/preven-tormentas-granizo-y-rafagas-de-hasta-90-kmh-en-cordoba_625658 (65 párrafos)",
   "- Perfil: Tormentas fuertes en Córdoba: prevén ráfagas de hasta 90 km/h y posible caída de granizo - (pronóstico, se ignora)",
   "Google Noticias 200 0",
-  "Google Noticias 200 63",
+  "Google Noticias 200 77",
+  "* Cadena 3 Argentina: Prevén tormentas, granizo y ráfagas de hasta 90 km/h en Córdoba - Cadena 3 Argentina -> https://www.cadena3.com/noticia/clima/preven-tormentas-granizo-y-rafagas-de-hasta-90-kmh-en-cordoba_625658 (65 párrafos)",
   "- Perfil: Tormentas fuertes en Córdoba: prevén ráfagas de hasta 90 km/h y posible caída de granizo - (pronóstico, se ignora)",
-  "Google Noticias 200 16"
+  "Google Noticias 200 8"
  ]
 }
