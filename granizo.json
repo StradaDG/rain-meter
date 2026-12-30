@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-30T13:02:05.025Z",
+ "updated": "2026-12-30T20:22:51.229Z",
  "date": "2026-12-30",
- "noticias": 22,
+ "noticias": 23,
  "barrios": [
   {
    "name": "Talleres",
    "first": "2026-12-30T03:45:07.000Z",
    "sources": [
     {
-     "src": "eldoce",
-     "time": "2026-12-30T03:45:07.000Z",
-     "title": "Múltiples barrios sin luz tras la tormenta con granizo en Córdoba - eldoce",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTnBNQ3FwMjU1bHRaM0ZUN2R1aGttd1pfTUQ3OG0zTzZaWldJeWV6Mk1aaGRxd05KU19rQ0FaUDh4RElOZjltVjRzYmJqbzlGeVZ2ZUlQX0VlYlV1eHlSN3pSbUtTT2NQTWRhTmVSNzM3SzRETUczUEp0cURXbEM1SjFKZVp2eENBM0diQU5KVzhITTI3WkdzekVOd0RPT05fZFp4RlFleS1YQdIBvgFBVV95cUxOaTVqVmE0ZGZkYmVfQ00ycWd4bFFuSzJyRlJYdmYwV01FWENlb3YtWjZwQU9VNHd4LWpjcWNqNWVtd3h0czc0QkpYLVgzWWRmZDFLQ0s5SnJzT0Fmd2NHRWl5LV9DZXMtMzl1cFRlTllmTmR2SlJWdXpPZ0s2U2VOdTJXT0lRZjZWb1BVOERTSlUybjRkWFUtaThya3FUdDBYOGlXR3BwdEtNcG80cWtsckI5bzBaN3pLd2wtUkJ3?oc=5"
+     "src": "Cadena 3",
+     "time": "2026-12-30T11:34:58.000Z",
+     "title": "Temporal en Córdoba: granizo y desbordes causan caos en la ciudad - Cadena 3 Argentina",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUktZXzZab1g1M1ZBM1RiZEN2aTNqY1ZoRE55QVpqOU9QcG9SNjJSX3dtYTJiaFJxMEhfeFlmMGlzX2tHUXRhZ3MxUXo4MmVZb2hyeG5vWVZ0NXhZRnNjSmFDeUlUb2ZjaF9SdUpWVkRpTi1LaEtJTHpGRl9pS3ZXWUJMaFBtc3JUbkM2Zy1TN1JuR0FodkRjN2p6V3NhOTBQc3FkRXRqVzU5NTRpbUg4anRn0gG3AUFVX3lxTE1OcDFmMTBzTTliZlNmN2l2eTVrVEZqRUpndm54Z3o2aE1DRHRQMWNxeFJvb2c5SGRmNk83c042ejdXX05lM29FQXo4UURwTGFaVmlqTmFyZkk3ZU5aeVFpQWFJMF9ma0VnSnBHTklRSzlWUmI5Y3RhZGZUUFByZlpOc1Y3b1prWm9uZFM0X0hJbTBrcEtJb1VqT2wwZ0syYmtPOUNuT2kwd3BTNDdiNzBrb0dmVW15WQ?oc=5"
+    },
+    {
+     "src": "Cadena 3",
+     "time": "2026-12-30T11:52:47.000Z",
+     "title": "Sacó su auto 0 km al mediodía y horas después el granizo le reventó la luneta en Córdoba - Cadena 3 Argentina",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQblhTRVpNdzJlT0d2NEJITEFxcE1OUkw1bUZ2WnBGMkV2b2dJdVdiaFpnZUgyVk1jRWhHTHpMcTBkeGVkZXNiZC1FQ3ZrZTRYZ3FfdG0tRTBYU3l3TGl2NXBwZU5WN3ZJYWtKWVcxQkxCSC1IQUd0LVV6NjA0TVZ3QklTd195Z0Rvc1J0bFlRWmtkVnNLOWd5SVVTS0Zpc1BzVGx6R2pUS0FITkFXc3ZyaTdPYzZjY2Z3dlBZYlVCaTh1bHVWQ2hySlBfbkd0b2xKbHdVUEtDNHF0QQ?oc=5"
+    },
+    {
+     "src": "Cadena 3",
+     "time": "2026-12-30T07:43:58.000Z",
+     "title": "Diluvió en la ciudad de Córdoba con caída de abundante granizo y fuertes ráfagas de viento - Cadena 3 Argentina",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNlZwcUlkVXZJaUtJZGZiLWV2ejdjb3kzdjhOREJzOGNWc2VTMERIOVp3TUNwUzFwRGtZRVZzd3JSVkh6WTU4ZGdhYmg4VGJKc19senUxR3NJaWRlMFpSbVRZSHNOQUdxTkphOXRPSE1uME5GUHl6VXNkeTJTNUxOQUVmajRKSUtaYjlpMF94OFdXRC15aFExcUhHQlF5bDJCY2g0M2pLMDZXZ3hFaGhLc2tHc2VJMUt5UmNKdVFxc2lzdFZBQjhISVZyU1FXVjdTN3QwUWJsay3SAd4BQVVfeXFMTnl5Yk9ET1NIck90NkRqcVZkZmVUWGJGMERyRHdZUG42VEd5VWlSV01Wd2JZMlZPSjBqbDRselhOWTItcF9ReTNSNk5UaGJELWJ2M205OUNGZmNWWWg5XzN0MHk5NVVYVy1SS1JySEdCbGE2d3NfWWh2bTRTazdpWjJQWVNobjNycWtZTjE2aGZJWFdwVHJWVTZpbmx4bUJUXzhhbm5CUUk2SGhtV1dSNWZGMUl1Z1RUemxXSmN1Y3NHY3ZVVUZ3SDFfY1hjTnlXaGlrNUFsWEM5Ml9qVTZB?oc=5"
     }
    ]
   },
@@ -53,13 +65,13 @@
   },
   {
    "name": "Carlos Paz",
-   "first": "2026-12-30T12:48:43.000Z",
+   "first": "2026-12-30T14:37:23.000Z",
    "sources": [
     {
      "src": "Vía País",
-     "time": "2026-12-30T12:48:43.000Z",
-     "title": "Epec explicó las causas de los cortes de luz en Córdoba tras el granizo y cómo reclamar - Vía País",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd1Y0SkI2SEtJWVprN2ZDT2JCVTQ4RUZWY1lNempWdFZiTTNSQ2lfQ1RxM2dFVUdJTWJ6VVQzMmpDblByVkVTdUExRmJCN3M3REgyTmNSTkVmTzdNbGFSQkcyRVV4bDFTdzlncHRYWTJCYVhOWGItLWt5NFMwVGp6bXVEWkRTQzhkNTlOdDYxUWd5dG96anpRR0ZqVE1LQnVGYmRrZS16dng?oc=5"
+     "time": "2026-12-30T14:37:23.000Z",
+     "title": "Estrenó un Fiat Cronos 0 km y el granizo se lo destrozó en Córdoba - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkhha2xTOHF0OVUtcHJ5R3NqN25QN0RuZkJoN0YxMWpFVGphT1ZwdEloZThGanE1VGN4WXNOTGRnSG85eE1hd21LQTh3aFFGOEtTV1VyVTlyVVJFYTR1LUtmTVhLTmhCMXFTVUhOU1llOGdmYk83dlFaLVRwSE5IbHhzRTJLNjZ3RldDSGwxdDl3SzNXYzhWQ2dlVzBfSTJSbDFUOE5JeVNrWDRtU1YtS0MydzlyQQ?oc=5"
     }
    ]
   }
@@ -78,12 +90,6 @@
    "link": "https://www.lavoz.com.ar/ciudadanos/videoresumen-ingreso-supercelda-cordoba-capital-impactante-caida-granizo-posterior_0_ENZD2o5o91.html"
   },
   {
-   "src": "Cadena 3",
-   "time": "2026-12-30T07:43:58.000Z",
-   "title": "Diluvió en la ciudad de Córdoba con caída de abundante granizo y fuertes ráfagas de viento",
-   "link": "https://www.cadena3.com/noticia/turno-noche/diluvio-en-la-ciudad-de-cordoba-con-caida-de-abundante-granizo-y-fuertes-rafagas-de-viento_625987"
-  },
-  {
    "src": "Perfil",
    "time": "2026-12-30T10:36:28.000Z",
    "title": "Fuerte temporal en Córdoba: calles anegadas, árboles caídos y graves destrozos por el granizo",
@@ -94,6 +100,18 @@
    "time": "2026-12-30T11:34:58.000Z",
    "title": "Temporal en Córdoba: granizo y desbordes causan caos en la ciudad",
    "link": "https://www.cadena3.com/noticia/sociedad/temporal-en-cordoba-granizo-y-desbordes-causan-caos-en-la-ciudad_626059"
+  },
+  {
+   "src": "Cadena 3",
+   "time": "2026-12-30T11:52:47.000Z",
+   "title": "Sacó su auto 0 km al mediodía y horas después el granizo le reventó la luneta en Córdoba",
+   "link": "https://www.cadena3.com/noticia/radioinforme-3/saco-su-auto-0-km-al-mediodia-y-horas-despues-el-granizo-le-revento-la-luneta-en-cordoba_626064"
+  },
+  {
+   "src": "Cadena 3",
+   "time": "2026-12-30T07:43:58.000Z",
+   "title": "Diluvió en la ciudad de Córdoba con caída de abundante granizo y fuertes ráfagas de viento",
+   "link": "https://www.cadena3.com/noticia/turno-noche/diluvio-en-la-ciudad-de-cordoba-con-caida-de-abundante-granizo-y-fuertes-rafagas-de-viento_625987"
   },
   {
    "src": "La Nueva Mañana",
@@ -114,44 +132,39 @@
    "link": "https://hoydia.com.ar/hoy-cordoba/defensa-civil-recibio-598-llamados-en-cordoba-tras-la-lluvia-y-el-granizo/"
   },
   {
-   "src": "Cadena 3",
-   "time": "2026-12-30T11:52:07.000Z",
-   "title": "Sacó su auto 0 km al mediodía y horas después el granizo le reventó la luneta en Córdoba",
-   "link": "https://www.cadena3.com/noticia/radioinforme-3/saco-su-auto-0-km-al-mediodia-y-horas-despues-el-granizo-le-revento-la-luneta-en-cordoba_626064"
-  },
-  {
    "src": "Vía País",
-   "time": "2026-12-30T12:48:43.000Z",
-   "title": "Epec explicó las causas de los cortes de luz en Córdoba tras el granizo y cómo reclamar",
-   "link": "https://viapais.com.ar/cordoba/cortes-luz-cordoba-temporal-epec-explico-causas-reclamar_0_zuymQQwmZ6.html"
+   "time": "2026-12-30T14:37:23.000Z",
+   "title": "Estrenó un Fiat Cronos 0 km y el granizo se lo destrozó en Córdoba",
+   "link": "https://viapais.com.ar/cordoba/estreno-auto-0-km-temporal-cordoba-destrozo-detalle-evito-tragedia_0_h2cOYWfLVL.html"
   }
  ],
  "debug": [
   "Google Noticias 200 100",
   "* Cba24n: En imágenes: así fue el paso del temporal con granizo en Córdoba - Cba24n -> https://www.cba24n.com.ar/cordoba/en-imagenes--asi-fue-el-paso-del-temporal-con-granizo-en-cordoba_a6b34c5272f7c311d85b1419f (0 párrafos)",
-  "* La Voz del Interior: Videoresumen: el ingreso de la \"supercelda\" a Córdoba capital y la impactante caída de gra -> https://www.lavoz.com.ar/ciudadanos/videoresumen-ingreso-supercelda-cordoba-capital-impactante-caida-granizo-posterior_0_ENZD2o5o91.html (22 párrafos)",
+  "- Vía País: ¿Vuelve el granizo a Córdoba? El pronóstico que preocupa para este miércoles - Vía País (pronóstico, se ignora)",
   "- Perfil fuera de la sección Córdoba, se ignora",
-  "* Cadena 3 Argentina: Diluvió en la ciudad de Córdoba con caída de abundante granizo y fuertes ráfagas de viento -> https://www.cadena3.com/noticia/turno-noche/diluvio-en-la-ciudad-de-cordoba-con-caida-de-abundante-granizo-y-fuertes-rafagas-de-viento_625987 (53 párrafos)",
+  "* La Voz del Interior: Videoresumen: el ingreso de la \"supercelda\" a Córdoba capital y la impactante caída de gra -> https://www.lavoz.com.ar/ciudadanos/videoresumen-ingreso-supercelda-cordoba-capital-impactante-caida-granizo-posterior_0_ENZD2o5o91.html (22 párrafos)",
   "* Perfil: Fuerte temporal en Córdoba: calles anegadas, árboles caídos y graves destrozos por el gran -> https://www.perfil.com/cordoba/fuerte-temporal-en-cordoba-calles-anegadas-arboles-caidos-y-graves-destrozos-por-el-granizo-ac7S44B9OhrZ (15 párrafos)",
   "* Cadena 3 Argentina: Temporal en Córdoba: granizo y desbordes causan caos en la ciudad - Cadena 3 Argentina -> https://www.cadena3.com/noticia/sociedad/temporal-en-cordoba-granizo-y-desbordes-causan-caos-en-la-ciudad_626059 (59 párrafos)",
-  "- Vía País: ¿Vuelve el granizo a Córdoba? El pronóstico que preocupa para este miércoles - Vía País (pronóstico, se ignora)",
+  "* Cadena 3 Argentina: Sacó su auto 0 km al mediodía y horas después el granizo le reventó la luneta en Córdoba - -> https://www.cadena3.com/noticia/radioinforme-3/saco-su-auto-0-km-al-mediodia-y-horas-despues-el-granizo-le-revento-la-luneta-en-cordoba_626064 (61 párrafos)",
+  "* Cadena 3 Argentina: Diluvió en la ciudad de Córdoba con caída de abundante granizo y fuertes ráfagas de viento -> https://www.cadena3.com/noticia/turno-noche/diluvio-en-la-ciudad-de-cordoba-con-caida-de-abundante-granizo-y-fuertes-rafagas-de-viento_625987 (53 párrafos)",
   "* La Nueva Mañana: Temporal en Córdoba: granizo, calles inundadas y destrozos en distintos barrios - La Nueva -> https://lmdiario.com.ar/contenido/537505/temporal-en-cordoba-granizo-calles-inundadas-y-destrozos-en-distintos-barrios (0 párrafos)",
   "* eldoce: Múltiples barrios sin luz tras la tormenta con granizo en Córdoba - eldoce -> https://eldoce.tv/actualidad/2026/12/29/multiples-barrios-sin-luz-tras-la-tormenta-con-granizo-en-cordoba/ (6 párrafos)",
   "* Hoy Día Córdoba: Defensa Civil recibió 598 llamados tras el granizo | 30 de diciembre de 2026 - Hoy Día Cór -> https://hoydia.com.ar/hoy-cordoba/defensa-civil-recibio-598-llamados-en-cordoba-tras-la-lluvia-y-el-granizo/ (13 párrafos)",
-  "* Cadena 3 Argentina: Sacó su auto 0 km al mediodía y horas después el granizo le reventó la luneta en Córdoba - -> https://www.cadena3.com/noticia/radioinforme-3/saco-su-auto-0-km-al-mediodia-y-horas-despues-el-granizo-le-revento-la-luneta-en-cordoba_626064 (61 párrafos)",
-  "* Vía País: Epec explicó las causas de los cortes de luz en Córdoba tras el granizo y cómo reclamar -  -> https://viapais.com.ar/cordoba/cortes-luz-cordoba-temporal-epec-explico-causas-reclamar_0_zuymQQwmZ6.html (17 párrafos)",
-  "Google Noticias 200 10",
+  "Google Noticias 200 9",
   "Google Noticias 200 100",
-  "* Cadena 3 Argentina: Diluvió en la ciudad de Córdoba con caída de abundante granizo y fuertes ráfagas de viento -> https://www.cadena3.com/noticia/turno-noche/diluvio-en-la-ciudad-de-cordoba-con-caida-de-abundante-granizo-y-fuertes-rafagas-de-viento_625987 (53 párrafos)",
   "* Cadena 3 Argentina: Sacó su auto 0 km al mediodía y horas después el granizo le reventó la luneta en Córdoba - -> https://www.cadena3.com/noticia/radioinforme-3/saco-su-auto-0-km-al-mediodia-y-horas-despues-el-granizo-le-revento-la-luneta-en-cordoba_626064 (61 párrafos)",
-  "* Cadena 3 Argentina: Temporal en Córdoba: granizo y desbordes causan caos en la ciudad - Cadena 3 Argentina -> https://www.cadena3.com/noticia/sociedad/temporal-en-cordoba-granizo-y-desbordes-causan-caos-en-la-ciudad_626059 (59 párrafos)",
+  "* Cadena 3 Argentina: Diluvió en la ciudad de Córdoba con caída de abundante granizo y fuertes ráfagas de viento -> https://www.cadena3.com/noticia/turno-noche/diluvio-en-la-ciudad-de-cordoba-con-caida-de-abundante-granizo-y-fuertes-rafagas-de-viento_625987 (53 párrafos)",
   "- Perfil fuera de la sección Córdoba, se ignora",
+  "* Cadena 3 Argentina: Temporal en Córdoba: granizo y desbordes causan caos en la ciudad - Cadena 3 Argentina -> https://www.cadena3.com/noticia/sociedad/temporal-en-cordoba-granizo-y-desbordes-causan-caos-en-la-ciudad_626059 (59 párrafos)",
   "* Perfil: Fuerte temporal en Córdoba: calles anegadas, árboles caídos y graves destrozos por el gran -> https://www.perfil.com/cordoba/fuerte-temporal-en-cordoba-calles-anegadas-arboles-caidos-y-graves-destrozos-por-el-granizo-ac7S44B9OhrZ (15 párrafos)",
   "* La Voz del Interior: Videoresumen: el ingreso de la \"supercelda\" a Córdoba capital y la impactante caída de gra -> https://www.lavoz.com.ar/ciudadanos/videoresumen-ingreso-supercelda-cordoba-capital-impactante-caida-granizo-posterior_0_ENZD2o5o91.html (22 párrafos)",
   "* eldoce: Múltiples barrios sin luz tras la tormenta con granizo en Córdoba - eldoce -> https://eldoce.tv/actualidad/2026/12/29/multiples-barrios-sin-luz-tras-la-tormenta-con-granizo-en-cordoba/ (6 párrafos)",
-  "- Perfil fuera de la sección Córdoba, se ignora",
-  "* La Nueva Mañana: Temporal en Córdoba: granizo, calles inundadas y destrozos en distintos barrios - La Nueva -> https://lmdiario.com.ar/contenido/537505/temporal-en-cordoba-granizo-calles-inundadas-y-destrozos-en-distintos-barrios (0 párrafos)",
   "* Cba24n: En imágenes: así fue el paso del temporal con granizo en Córdoba - Cba24n -> https://www.cba24n.com.ar/cordoba/en-imagenes--asi-fue-el-paso-del-temporal-con-granizo-en-cordoba_a6b34c5272f7c311d85b1419f (0 párrafos)",
-  "Google Noticias 429 0"
+  "* La Nueva Mañana: Temporal en Córdoba: granizo, calles inundadas y destrozos en distintos barrios - La Nueva -> https://lmdiario.com.ar/contenido/537505/temporal-en-cordoba-granizo-calles-inundadas-y-destrozos-en-distintos-barrios (0 párrafos)",
+  "* Hoy Día Córdoba: Defensa Civil recibió 598 llamados tras el granizo | 30 de diciembre de 2026 - Hoy Día Cór -> https://hoydia.com.ar/hoy-cordoba/defensa-civil-recibio-598-llamados-en-cordoba-tras-la-lluvia-y-el-granizo/ (13 párrafos)",
+  "Google Noticias 200 29",
+  "* Vía País: Estrenó un Fiat Cronos 0 km y el granizo se lo destrozó en Córdoba - Vía País -> https://viapais.com.ar/cordoba/estreno-auto-0-km-temporal-cordoba-destrozo-detalle-evito-tragedia_0_h2cOYWfLVL.html (28 párrafos)",
+  "- Vía País: ¿Vuelve el granizo a Córdoba? El pronóstico que preocupa para este miércoles - Vía País (pronóstico, se ignora)"
  ]
 }
