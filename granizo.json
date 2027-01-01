@@ -1,47 +1,13 @@
 {
- "updated": "2026-12-31T22:29:02.457Z",
- "date": "2026-12-31",
- "noticias": 2,
- "barrios": [
-  {
-   "name": "Talleres",
-   "first": "2026-12-31T11:41:48.000Z",
-   "sources": [
-    {
-     "src": "Vía País",
-     "time": "2026-12-31T11:41:48.000Z",
-     "title": "Granizo en Córdoba: cuánto cuesta arreglar un auto dañado y cuánto demoran los talleres - Vía País",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbF9La3R2YjVVVk5JLW9tS0tVMjNTSlkzWE5wZEpEQTJuQV9rbkYzY2lDb1JnQ2JWXzlnejJreTNTZE9wVHlCd3NQaDZtckRWdE01RURKZ0NBOTdOMkFpWTJlY2RqQTdrYWcwTzBWbXphUHpHTzZQcjdWQ1RBQ2hZbkVKSXdtQzNjTGFDenNwckNCQVd3ZUdTUGpnUjVLZ2RBbl9nb0xnMlpER0t6NXc?oc=5"
-    }
-   ]
-  },
-  {
-   "name": "Carlos Paz",
-   "first": "2026-12-31T11:41:48.000Z",
-   "sources": [
-    {
-     "src": "Vía País",
-     "time": "2026-12-31T11:41:48.000Z",
-     "title": "Granizo en Córdoba: cuánto cuesta arreglar un auto dañado y cuánto demoran los talleres - Vía País",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbF9La3R2YjVVVk5JLW9tS0tVMjNTSlkzWE5wZEpEQTJuQV9rbkYzY2lDb1JnQ2JWXzlnejJreTNTZE9wVHlCd3NQaDZtckRWdE01RURKZ0NBOTdOMkFpWTJlY2RqQTdrYWcwTzBWbXphUHpHTzZQcjdWQ1RBQ2hZbkVKSXdtQzNjTGFDenNwckNCQVd3ZUdTUGpnUjVLZ2RBbl9nb0xnMlpER0t6NXc?oc=5"
-    }
-   ]
-  }
- ],
- "reportes": [
-  {
-   "src": "Vía País",
-   "time": "2026-12-31T11:41:48.000Z",
-   "title": "Granizo en Córdoba: cuánto cuesta arreglar un auto dañado y cuánto demoran los talleres",
-   "link": "https://viapais.com.ar/cordoba/granizo-cordoba-cuesta-arreglar-auto-danado-demoran-talleres_0_t5OvEJhhht.html"
-  }
- ],
+ "updated": "2027-01-01T03:07:06.833Z",
+ "date": "2027-01-01",
+ "noticias": 0,
+ "barrios": [],
+ "reportes": [],
  "debug": [
-  "Google Noticias 200 53",
-  "* Vía País: Granizo en Córdoba: cuánto cuesta arreglar un auto dañado y cuánto demoran los talleres -  -> https://viapais.com.ar/cordoba/granizo-cordoba-cuesta-arreglar-auto-danado-demoran-talleres_0_t5OvEJhhht.html (12 párrafos)",
+  "Google Noticias 200 56",
   "Google Noticias 200 0",
-  "Google Noticias 200 100",
-  "Google Noticias 200 38",
-  "* Vía País: Granizo en Córdoba: cuánto cuesta arreglar un auto dañado y cuánto demoran los talleres -  -> https://viapais.com.ar/cordoba/granizo-cordoba-cuesta-arreglar-auto-danado-demoran-talleres_0_t5OvEJhhht.html (12 párrafos)"
+  "Google Noticias 200 76",
+  "Google Noticias 200 27"
  ]
 }
