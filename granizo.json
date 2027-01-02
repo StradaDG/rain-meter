@@ -1,13 +1,43 @@
 {
- "updated": "2027-01-02T15:08:12.354Z",
+ "updated": "2027-01-02T20:13:26.912Z",
  "date": "2027-01-02",
- "noticias": 0,
- "barrios": [],
- "reportes": [],
+ "noticias": 4,
+ "barrios": [
+  {
+   "name": "Carlos Paz",
+   "first": "2027-01-02T17:43:29.000Z",
+   "sources": [
+    {
+     "src": "Vía País",
+     "time": "2027-01-02T17:43:29.000Z",
+     "title": "Se viene un brusco cambio de tiempo en Córdoba: alertan por tormentas fuertes, granizo y ráfagas - Vía País",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXFTWk40LTJ6UWZvZjdVb180Mm9NUmNfUU1HVnA2TnE5ZndCc0l6enpNR1lpLVhqTktMblc3UVJ4cjB4SHNWNWt6ay1LVnBnUzVyWjFaQlpubTBJMmVIbF91b1o2bG5Uck5tR25PQnVUanVJOVdlenQxaGNuVjJFak9Selc1Y3JjMVotTFdIQW1GRnNRWEpsT2g2VDd1bV9PSTdpZkxkYzVPZ2VvWG1kTTdpb002OXpJcjhJSw?oc=5"
+    }
+   ]
+  }
+ ],
+ "reportes": [
+  {
+   "src": "La Voz del Interior",
+   "time": "2027-01-02T17:07:53.000Z",
+   "title": "Clima. Alerta por tormentas en Córdoba: prevén lluvias intensas, granizo y fuertes ráfagas",
+   "link": "https://www.lavoz.com.ar/servicios/alerta-tormentas-cordoba-preven-lluvias-intensas-granizo-fuertes-rafagas_0_3Xux8zkHiz.html"
+  },
+  {
+   "src": "Vía País",
+   "time": "2027-01-02T17:43:29.000Z",
+   "title": "Se viene un brusco cambio de tiempo en Córdoba: alertan por tormentas fuertes, granizo y ráfagas",
+   "link": "https://viapais.com.ar/cordoba/advierten-fuertes-tormentas-cordoba-llegan-zonas-podrian-sufrir-granizo_0_ycyFow7kmq.html"
+  }
+ ],
  "debug": [
-  "Google Noticias 200 16",
+  "Google Noticias 200 22",
+  "* La Voz del Interior: Clima. Alerta por tormentas en Córdoba: prevén lluvias intensas, granizo y fuertes ráfagas -> https://www.lavoz.com.ar/servicios/alerta-tormentas-cordoba-preven-lluvias-intensas-granizo-fuertes-rafagas_0_3Xux8zkHiz.html (19 párrafos)",
+  "* Vía País: Se viene un brusco cambio de tiempo en Córdoba: alertan por tormentas fuertes, granizo y r -> https://viapais.com.ar/cordoba/advierten-fuertes-tormentas-cordoba-llegan-zonas-podrian-sufrir-granizo_0_ycyFow7kmq.html (16 párrafos)",
   "Google Noticias 200 0",
-  "Google Noticias 200 14",
-  "Google Noticias 200 3"
+  "Google Noticias 200 22",
+  "* La Voz del Interior: Clima. Alerta por tormentas en Córdoba: prevén lluvias intensas, granizo y fuertes ráfagas -> https://www.lavoz.com.ar/servicios/alerta-tormentas-cordoba-preven-lluvias-intensas-granizo-fuertes-rafagas_0_3Xux8zkHiz.html (19 párrafos)",
+  "Google Noticias 200 4",
+  "* Vía País: Se viene un brusco cambio de tiempo en Córdoba: alertan por tormentas fuertes, granizo y r -> https://viapais.com.ar/cordoba/advierten-fuertes-tormentas-cordoba-llegan-zonas-podrian-sufrir-granizo_0_ycyFow7kmq.html (16 párrafos)"
  ]
 }
